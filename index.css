@@ -1,0 +1,48 @@
+body {
+    background-color: rgba(235, 205, 235, 0.507);
+    font-family: Arial, Helvetica, sans-serif;
+}
+#introduction{
+    background-color: #dac4cafd;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+#abt, #prjct{
+    background-color: #dac4cafd;
+    text-align: left;
+    margin: 60px;
+    padding: 40px;
+    margin-bottom: 30px;
+}
+#linkthing{
+    color: black;
+}
+#foter{
+    background-color: #dac4cafd;
+    padding: 8px;
+    text-align: center;   
+}
+#prjct-container {
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+    flex-wrap: wrap;
+    justify-content: start; 
+    padding: 30px;
+}
+
+#project1, #project2, #project3 , #project4{
+    width: 250px;
+    height: 250px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    border: 1px solid black; 
+}
+#aboutme-link{
+    text-decoration: none;
+    color: black;
+}
